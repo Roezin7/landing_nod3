@@ -331,16 +331,22 @@ main {
     transform 0.22s ease,
     border-color 0.22s ease,
     background 0.22s ease,
-    box-shadow 0.22s ease;
+    box-shadow 0.22s ease,
+    color 0.22s ease;
 }
 
 .btn::before {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(110deg, transparent, rgba(255, 255, 255, 0.22), transparent);
+  background: linear-gradient(110deg, transparent, rgba(255, 255, 255, 0.16), transparent);
   transform: translateX(-120%);
   transition: transform 0.55s ease;
+}
+
+.btn > svg,
+.btn {
+  z-index: 1;
 }
 
 .btn:hover {
@@ -354,13 +360,28 @@ main {
 .btn-primary {
   color: #fff;
   background:
-    radial-gradient(circle at 24% 0%, rgba(255, 255, 255, 0.24), transparent 34%),
-    linear-gradient(135deg, var(--red-hot), #d71821 48%, #8d0c12);
-  box-shadow: 0 18px 46px rgba(255, 52, 52, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+    linear-gradient(90deg, rgba(255, 255, 255, 0.14), transparent 22%, rgba(255, 255, 255, 0.06) 64%, transparent),
+    radial-gradient(circle at 18% 12%, rgba(255, 92, 92, 0.58), transparent 26%),
+    linear-gradient(135deg, #4d0508 0%, #9f0d14 44%, #ff3434 100%);
+  border-color: rgba(255, 87, 87, 0.72);
+  box-shadow:
+    0 18px 48px rgba(255, 52, 52, 0.18),
+    0 0 0 1px rgba(255, 255, 255, 0.05) inset,
+    0 1px 0 rgba(255, 255, 255, 0.28) inset,
+    -16px 0 42px rgba(255, 52, 52, 0.16);
 }
 
 .btn-primary:hover {
-  box-shadow: 0 22px 60px rgba(255, 52, 52, 0.42);
+  border-color: rgba(255, 141, 141, 0.86);
+  background:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.18), transparent 24%, rgba(255, 255, 255, 0.08) 64%, transparent),
+    radial-gradient(circle at 72% 20%, rgba(255, 255, 255, 0.2), transparent 24%),
+    linear-gradient(135deg, #350406 0%, #820a10 38%, #e1222a 100%);
+  box-shadow:
+    0 22px 68px rgba(255, 52, 52, 0.26),
+    0 0 34px rgba(255, 52, 52, 0.16),
+    0 0 0 1px rgba(255, 255, 255, 0.08) inset,
+    0 1px 0 rgba(255, 255, 255, 0.32) inset;
 }
 
 .btn-ghost {
