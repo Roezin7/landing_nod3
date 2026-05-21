@@ -43,11 +43,7 @@ const stagger = {
 function BrandWatermark({ className = "" }) {
   return (
     <div className={`brand-watermark ${className}`} aria-hidden="true">
-      <span className="brand-mark">
-        <span className="mark-line mark-a" />
-        <span className="mark-line mark-b" />
-        <span className="mark-line mark-c" />
-      </span>
+      <img src="/isotipo-nod3.png" alt="" />
     </div>
   );
 }
@@ -55,12 +51,7 @@ function BrandWatermark({ className = "" }) {
 function Logo({ compact = false }) {
   return (
     <a className="brand" href="#inicio" aria-label="Nod3 Studio">
-      <img className="brand-image" src="/logo-nod3.png" alt="" onError={(event) => event.currentTarget.remove()} />
-      <span className="brand-mark" aria-hidden="true">
-        <span className="mark-line mark-a" />
-        <span className="mark-line mark-b" />
-        <span className="mark-line mark-c" />
-      </span>
+      <img className="brand-isotipo" src="/isotipo-nod3.png" alt="" />
       {!compact && (
         <span className="brand-word">
           Nod<span>3</span>

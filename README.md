@@ -122,8 +122,9 @@ También puedes usar el archivo `render.yaml` desde Blueprint.
 
 ## Assets de marca
 
-La landing incluye un isotipo CSS inspirado en Nod3 para funcionar desde el primer build. Puedes colocar tus archivos en `client/src/assets/` para futuras iteraciones:
+La landing usa el isotipo real en `client/src/assets/isotipo-nod3.png` y también lo carga como favicon de la pestaña con `client/src/assets/favicon.png`.
+
+Puedes agregar otros materiales de marca en `client/src/assets/` para futuras iteraciones:
 
 - `logo-nod3.png`
-- `isotipo-nod3.png`
 - `anuncio-nod3.jpeg`

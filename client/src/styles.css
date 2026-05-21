@@ -225,19 +225,16 @@ main {
   position: relative;
   display: inline-flex;
   align-items: center;
-  gap: 13px;
+  gap: 12px;
   flex: 0 0 auto;
 }
 
-.brand-image {
-  width: 138px;
-  height: 40px;
+.brand-isotipo {
+  width: 42px;
+  height: 42px;
   object-fit: contain;
-}
-
-.brand-image + .brand-mark,
-.brand-image + .brand-mark + .brand-word {
-  display: none;
+  border-radius: 8px;
+  filter: drop-shadow(0 0 18px rgba(255, 52, 52, 0.18));
 }
 
 .brand-mark {
@@ -549,12 +546,14 @@ h3 {
   display: grid;
   place-items: center;
   pointer-events: none;
-  opacity: 0.055;
-  filter: blur(0.1px);
+  opacity: 0.06;
+  filter: saturate(1.08);
 }
 
-.brand-watermark .brand-mark {
-  transform: scale(4.2);
+.brand-watermark img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
 
 .hero-watermark {
@@ -1415,36 +1414,9 @@ small {
     font-size: 1.18rem;
   }
 
-  .brand-image {
-    width: 106px;
-    height: 32px;
-  }
-
-  .brand-mark {
-    width: 37px;
-    height: 31px;
-  }
-
-  .mark-line {
-    height: 5px;
-  }
-
-  .mark-a {
-    width: 29px;
-    left: 8px;
-    top: 7px;
-  }
-
-  .mark-b {
-    width: 35px;
-    left: 1px;
-    bottom: 6px;
-  }
-
-  .mark-c {
-    width: 31px;
-    right: -3px;
-    top: 14px;
+  .brand-isotipo {
+    width: 34px;
+    height: 34px;
   }
 
   .btn-small {
@@ -1737,8 +1709,9 @@ small {
     gap: 9px;
   }
 
-  .brand-image {
-    width: 96px;
+  .brand-isotipo {
+    width: 32px;
+    height: 32px;
   }
 
   .brand-word {
