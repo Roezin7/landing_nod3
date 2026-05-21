@@ -401,6 +401,10 @@ main {
   font-size: 0.92rem;
 }
 
+.mobile-label {
+  display: none;
+}
+
 .section {
   position: relative;
   width: min(var(--max), calc(100vw - 44px));
@@ -1367,47 +1371,138 @@ small {
 }
 
 @media (max-width: 720px) {
+  body {
+    background:
+      radial-gradient(circle at 50% 2%, rgba(255, 52, 52, 0.16), transparent 22rem),
+      linear-gradient(180deg, #080808 0%, #101011 48%, #080808 100%);
+  }
+
+  .grid-layer {
+    background-size: 48px 48px;
+    opacity: 0.16;
+  }
+
+  .background-waves {
+    opacity: 0.54;
+  }
+
+  .orbital,
+  .particle-field {
+    opacity: 0.48;
+  }
+
   .site-header {
-    padding: 12px 12px 0;
+    padding: 10px 10px 0;
+  }
+
+  .site-header.is-scrolled {
+    padding-top: 8px;
   }
 
   .nav-shell,
   .section,
   .cta-band,
   .footer {
-    width: min(100% - 28px, var(--max));
+    width: min(100% - 32px, var(--max));
+  }
+
+  .nav-shell {
+    gap: 10px;
+    padding: 10px;
   }
 
   .brand-word {
-    font-size: 1.32rem;
+    font-size: 1.18rem;
   }
 
   .brand-image {
-    width: 112px;
-    height: 34px;
+    width: 106px;
+    height: 32px;
+  }
+
+  .brand-mark {
+    width: 37px;
+    height: 31px;
+  }
+
+  .mark-line {
+    height: 5px;
+  }
+
+  .mark-a {
+    width: 29px;
+    left: 8px;
+    top: 7px;
+  }
+
+  .mark-b {
+    width: 35px;
+    left: 1px;
+    bottom: 6px;
+  }
+
+  .mark-c {
+    width: 31px;
+    right: -3px;
+    top: 14px;
   }
 
   .btn-small {
     min-height: 38px;
-    padding: 0 10px;
+    padding: 0 11px;
     font-size: 0.8rem;
+    gap: 7px;
+  }
+
+  .desktop-label {
+    display: none;
+  }
+
+  .mobile-label {
+    display: inline;
   }
 
   .section {
-    padding: 82px 0;
+    padding: 70px 0;
   }
 
   .hero {
     min-height: auto;
-    padding-top: 54px;
+    padding-top: 42px;
+    gap: 22px;
   }
 
   h1 {
-    font-size: clamp(3.15rem, 17vw, 4.7rem);
+    margin-top: 14px;
+    font-size: clamp(2.76rem, 13.5vw, 4rem);
+    line-height: 0.94;
   }
 
   h2 {
-    font-size: clamp(2rem, 12vw, 3.35rem);
+    font-size: clamp(2rem, 10.8vw, 3.1rem);
+    line-height: 1;
+  }
+
+  h3 {
+    font-size: 1.08rem;
+  }
+
+  .eyebrow,
+  .section-kicker {
+    font-size: 0.74rem;
+    line-height: 1.35;
+  }
+
+  .hero-subtitle {
+    margin-top: 18px;
+    font-size: 1rem;
+    line-height: 1.55;
+  }
+
+  .microcopy {
+    margin-top: 16px;
+    font-size: 0.88rem;
+    line-height: 1.55;
   }
 
   .hero-actions,
@@ -1416,66 +1511,85 @@ small {
     flex-direction: column;
   }
 
+  .hero-actions {
+    gap: 10px;
+    margin-top: 24px;
+  }
+
   .hero-actions .btn,
   .cta-band .btn {
     width: 100%;
   }
 
   .hero-visual {
-    min-height: 480px;
-    margin-top: 12px;
+    display: grid;
+    gap: 12px;
+    min-height: auto;
+    margin-top: 14px;
+    padding: 18px 0 4px;
   }
 
   .hero-visual::before {
-    inset: 66px 10px 34px 8px;
+    inset: 0 -6px 0 -6px;
+    border-radius: 8px;
+    transform: none;
   }
 
   .hero-visual::after,
   .brand-art,
-  .hero-watermark {
-    opacity: 0.035;
+  .hero-watermark,
+  .connection-lines,
+  .system-core,
+  .signal-ring {
+    display: none;
   }
 
-  .system-core {
-    left: calc(50% - 32px);
-    top: calc(50% - 32px);
-    width: 64px;
-    height: 64px;
+  .glass-panel,
+  .feature-card,
+  .solution-card,
+  .audience-card,
+  .contact-card,
+  .cta-band,
+  .process-step {
+    box-shadow: 0 18px 58px rgba(0, 0, 0, 0.46), 0 0 28px rgba(255, 52, 52, 0.06);
+  }
+
+  .chat-mockup,
+  .dashboard-mockup,
+  .lead-card,
+  .task-card,
+  .automation-chip {
+    position: relative;
+    inset: auto;
+    right: auto;
+    bottom: auto;
+    left: auto;
+    top: auto;
+    width: 100%;
+    transform: none;
   }
 
   .chat-mockup {
-    width: 82%;
-    top: 26px;
+    padding: 13px;
   }
 
   .dashboard-mockup {
-    width: 82%;
-    bottom: 34px;
+    padding: 14px;
   }
 
   .lead-card {
-    left: 6px;
-    bottom: 178px;
-    width: min(258px, 73%);
+    padding: 13px;
   }
 
   .task-card {
-    right: 2px;
-    top: 255px;
-    width: min(256px, 72%);
+    padding: 13px;
   }
 
   .automation-chip {
-    right: 6px;
-    top: 202px;
+    justify-content: center;
+    width: fit-content;
+    margin: 0 auto;
     font-size: 0.84rem;
-  }
-
-  .signal-ring {
-    left: 38%;
-    top: 43%;
-    width: 132px;
-    height: 132px;
   }
 
   .card-grid.four,
@@ -1491,6 +1605,8 @@ small {
 
   .dash-bars {
     height: 116px;
+    margin-top: 16px;
+    padding: 10px;
   }
 
   .dash-footer {
@@ -1504,6 +1620,8 @@ small {
   .solution-card {
     grid-template-columns: 44px 1fr;
     align-items: start;
+    gap: 14px;
+    padding: 18px;
   }
 
   .solution-number {
@@ -1512,7 +1630,7 @@ small {
 
   .solution-icon {
     grid-column: 1;
-    grid-row: 2;
+    grid-row: 1;
     width: 44px;
     height: 44px;
   }
@@ -1522,13 +1640,175 @@ small {
     grid-row: 1 / span 2;
   }
 
+  .section-heading {
+    margin-bottom: 28px;
+  }
+
+  .section-heading p {
+    margin-top: 14px;
+    font-size: 1rem;
+    line-height: 1.58;
+  }
+
+  .feature-card {
+    min-height: auto;
+    padding: 19px;
+  }
+
+  .feature-card h3 {
+    margin-top: 34px;
+  }
+
+  .audience-card {
+    min-height: 72px;
+    padding: 16px;
+  }
+
+  .process-step {
+    min-height: auto;
+    padding: 18px;
+  }
+
+  .process-step h3 {
+    margin-top: 28px;
+  }
+
+  .cta-band {
+    gap: 22px;
+    padding: 24px;
+  }
+
+  .cta-band h2 {
+    font-size: clamp(1.9rem, 9.8vw, 2.8rem);
+  }
+
+  .contact-layout {
+    gap: 28px;
+  }
+
+  .contact-copy p {
+    font-size: 1rem;
+    line-height: 1.58;
+  }
+
+  .contact-signals {
+    gap: 8px;
+    margin-top: 20px;
+  }
+
+  .contact-card {
+    padding: 18px;
+  }
+
+  form {
+    gap: 13px;
+  }
+
+  input,
+  textarea {
+    padding: 12px 13px;
+  }
+
   .footer {
     flex-direction: column;
     align-items: flex-start;
+    gap: 20px;
+    padding: 42px 0 34px;
   }
 
   .footer-links {
     justify-content: flex-start;
+  }
+}
+
+@media (max-width: 420px) {
+  .nav-shell,
+  .section,
+  .cta-band,
+  .footer {
+    width: min(100% - 24px, var(--max));
+  }
+
+  .nav-shell {
+    padding: 9px;
+  }
+
+  .brand {
+    gap: 9px;
+  }
+
+  .brand-image {
+    width: 96px;
+  }
+
+  .brand-word {
+    font-size: 1.05rem;
+  }
+
+  .btn-small {
+    min-height: 36px;
+    padding: 0 9px;
+    font-size: 0.76rem;
+  }
+
+  h1 {
+    font-size: clamp(2.48rem, 13.1vw, 3.25rem);
+  }
+
+  .hero-subtitle {
+    font-size: 0.96rem;
+  }
+
+  .btn {
+    min-height: 46px;
+    padding: 0 15px;
+  }
+
+  .bubble {
+    max-width: 92%;
+    padding: 11px 12px;
+    font-size: 0.86rem;
+  }
+
+  .dash-header {
+    align-items: flex-start;
+  }
+
+  .dash-header strong {
+    font-size: 1rem;
+  }
+
+  .status-pill {
+    padding: 5px 8px;
+    font-size: 0.82rem;
+  }
+
+  .dash-states span {
+    padding: 7px 5px;
+    font-size: 0.72rem;
+  }
+
+  .lead-card,
+  .task-card {
+    align-items: flex-start;
+  }
+
+  .solution-card {
+    grid-template-columns: 1fr;
+  }
+
+  .solution-number {
+    display: none;
+  }
+
+  .solution-icon,
+  .solution-card > div:last-child {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .footer-links {
+    gap: 10px 12px;
   }
 }
 

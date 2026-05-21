@@ -92,7 +92,8 @@ function Header() {
           ))}
         </div>
         <a className="btn btn-small btn-primary" href="#contacto">
-          Solicitar diagnóstico
+          <span className="desktop-label">Solicitar diagnóstico</span>
+          <span className="mobile-label">Diagnóstico</span>
           <ArrowRight size={16} />
         </a>
       </nav>
